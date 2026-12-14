@@ -90,12 +90,6 @@ return {
 					require("telescope").load_extension("emoji")
 				end,
 			},
-			{
-				"LinArcX/telescope-env.nvim",
-				config = function()
-					require("telescope").load_extension("env")
-				end,
-			},
 		},
 	},
 	{ "lewis6991/gitsigns.nvim", event = "VeryLazy", config = true },
